@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Profile</h1>
+
+        <form action="" id="profileForm">
+            <input type="text" name="name" id="name" required>
+            <input type="email" name="email" id="email" required>
+            <button type="submit">Update profile</button>
+        </form>
+
+
+        <p id="message"></p>
+
+        <hr>
+
+        <h2>Change password</h2>
+
+        <form action="" id="passwordForm">
+            <input type="password" id="currentPassword" placeholder="Current password" required>
+            <input type="password" id="newPassword" placeholder="New password" required>
+            <button type="submit">Change password</button>
+        </form>
+
+        <p id="passwordMessage"></p>
+        <a href="dashboard.html">Back to dashboard</a>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -8,3 +8,5 @@ const isAuthenticated = (req, res, next) => {
         message: "Access denied, please login"
     })
 }
+
+export { isAuthenticated };
